@@ -6,8 +6,8 @@ log-level: info
 proxies:
 - name: 🇰🇭 KH 01 - xiaohe
   type: vmess
-  server: 164.37.216.15
-  port: 11371
+  server: 164.37.216.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -36,10 +36,10 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 164.37.216.17
 - name: 🇰🇭 KH 04 - xiaohe
   type: vmess
-  server: 164.37.216.8
+  server: 164.37.216.17
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -68,7 +68,7 @@ proxies:
   servername: ''
 - name: 🇰🇭 KH 07 - xiaohe
   type: vmess
-  server: 164.37.216.17
+  server: 164.37.216.8
   port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -76,8 +76,35 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 164.37.216.17
+  servername: ''
 - name: 🇰🇭 KH 08 - xiaohe
+  type: vmess
+  server: 164.37.216.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇰🇭 KH 09 - xiaohe
+  type: vless
+  server: 3.147.85.135
+  port: 2087
+  uuid: 3115a4c4-933f-4807-b4bc-963f39bdd9b4
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: dl.bluenetdm.dpdns.org
+- name: 🇰🇭 KH 10 - xiaohe
+  type: ss
+  server: 164.37.216.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇰🇭 KH 11 - xiaohe
   type: vmess
   server: 164.37.216.17
   port: 1270
@@ -88,7 +115,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇰🇭 KH 09 - xiaohe
+- name: 🇰🇭 KH 12 - xiaohe
   type: vmess
   server: 164.37.216.17
   port: 1270
@@ -113,6 +140,9 @@ proxy-groups:
   - 🇰🇭 KH 07 - xiaohe
   - 🇰🇭 KH 08 - xiaohe
   - 🇰🇭 KH 09 - xiaohe
+  - 🇰🇭 KH 10 - xiaohe
+  - 🇰🇭 KH 11 - xiaohe
+  - 🇰🇭 KH 12 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -127,5 +157,8 @@ proxy-groups:
   - 🇰🇭 KH 07 - xiaohe
   - 🇰🇭 KH 08 - xiaohe
   - 🇰🇭 KH 09 - xiaohe
+  - 🇰🇭 KH 10 - xiaohe
+  - 🇰🇭 KH 11 - xiaohe
+  - 🇰🇭 KH 12 - xiaohe
 rules:
 - MATCH,PROXIES
